@@ -8,6 +8,6 @@ This site is broken into three separate topics:
 
 * Productivity and Collaboration Tech blog for business users
 * Agile Service Management guidance for IT and tech pros
-* Leadership how-to's to develop a diverse workforce for everyone
+* [Leadership how-to's](https://github.com/SolutionStrategist/Leadership/wiki) to develop a diverse workforce for everyone
 
 The thoughts and ideas here are my own. Take what you need and leave the rest.  Tell me what is and isn't working for you via [Twitter](https://twitter.com/karuana) or [LinkedIn](https://linkedin.com/in/karuanagatimu).  I'm always happy to hear from you. 
